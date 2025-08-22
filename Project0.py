@@ -140,6 +140,12 @@ def sumEven(p1, p2):
 #==========================================================================
 
 def addValue(valueList, value):
+    """This function adds a set amount to every value within a list
+
+    Args:
+        valueList (list): list of values
+        value (float): the set amount being added to every value within the list
+    """
 
     for i in range(len(valueList)):
         valueList[i] += value
@@ -171,6 +177,16 @@ def addValue(valueList, value):
 #==========================================================================
 
 def fullNames(firstNamesList, lastNamesList):
+    """This function creates a list of first and last names from two provided lists of only first names and only last names. 
+    Each first name will receive every last name within the lastNameList before iterating to the next first name.
+
+    Args:
+        firstNamesList (list): A list of first names
+        lastNamesList (list): A list of last names
+
+    Returns:
+        list: A list of first and last names 
+    """
     fullNamesList = []
     for i in range(len(firstNamesList)):
         for j in range(len(lastNamesList)):
@@ -205,6 +221,14 @@ def fullNames(firstNamesList, lastNamesList):
 #=============================================================================
 
 def countLowerCase(givenString):
+    """This function counts all of the lowercase letters within a provided string
+
+    Args:
+        givenString (str): The string provided 
+
+    Returns:
+        int: the integer amount of lowercase letters within the string
+    """
     givenString = list(givenString)
     lowercase = 0
 
